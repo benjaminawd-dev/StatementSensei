@@ -1,5 +1,85 @@
 # Changelog
 
+## [0.10.17](https://github.com/benjaminawd-dev/StatementSensei/compare/v0.10.16...v0.10.17) (2026-12-25)
+
+
+### Features
+
+* editable transactions, date filter and dev deploy comments ([efd3a8e](https://github.com/benjaminawd-dev/StatementSensei/commit/efd3a8efce95e0baed3e411c40276b5ace17041e))
+* editable transactions, date filter and dev deploy comments ([eadc5c0](https://github.com/benjaminawd-dev/StatementSensei/commit/eadc5c0777ed41b02bedef88ff4246952a46b7de))
+* **webapp:** add a StatementSensei badge and have the smoke test read badge alt text ([b32a7f7](https://github.com/benjaminawd-dev/StatementSensei/commit/b32a7f73fa421cbc00ec415f5962fd146dca7b75))
+* **webapp:** add Cloudflare Web Analytics to the hosted app ([cea4083](https://github.com/benjaminawd-dev/StatementSensei/commit/cea4083b601869e14d6237e4b8b09c77e6526c30))
+* **webapp:** show the monopoly version and link on the About page ([8c5f2d4](https://github.com/benjaminawd-dev/StatementSensei/commit/8c5f2d4da04be918079b8b1505e07d1b1f4a3bca))
+* **webapp:** split the About page into Supported banks, FAQ and Contact tabs ([6d7ffce](https://github.com/benjaminawd-dev/StatementSensei/commit/6d7ffce460a922b22dd84f96a09bfe676c7050c6))
+
+
+### Bug Fixes
+
+* always run the checked-out code on Streamlit Community Cloud ([935e350](https://github.com/benjaminawd-dev/StatementSensei/commit/935e3506e105a9d3d156a79ea829bb08cc344582))
+* always run the checked-out code on Streamlit Community Cloud ([fa6495a](https://github.com/benjaminawd-dev/StatementSensei/commit/fa6495a9d072850909c7d1a11d4414fe42b34e55))
+* **ci:** also check app page loads in healthcheck ([c0c9ef3](https://github.com/benjaminawd-dev/StatementSensei/commit/c0c9ef3f447fbdd939f8a0934d147ca554d8fb7e))
+* **ci:** show full error text on healthcheck failure ([535deeb](https://github.com/benjaminawd-dev/StatementSensei/commit/535deebf78aea616e2d0c88443e26528777f913e))
+* **ci:** use Playwright to detect app errors in healthcheck ([f75a338](https://github.com/benjaminawd-dev/StatementSensei/commit/f75a338510fd6c7bae466822b4fcb17193f10f1d))
+* **hooks:** read the version with uv and run the requirements hook under bash ([d4fd7ad](https://github.com/benjaminawd-dev/StatementSensei/commit/d4fd7ad4f9f2cf23f2b95ddb4aa44e8fe1ab8eec))
+* read scanned statements with OCR instead of crashing ([039745c](https://github.com/benjaminawd-dev/StatementSensei/commit/039745c760e9b46692f0d266ccd684b258c14d33))
+* read scanned statements with OCR instead of crashing ([ea79169](https://github.com/benjaminawd-dev/StatementSensei/commit/ea7916956570a50a41f4dad1316cb4bc4baf9104))
+* remove sources.list causing apt failure on Streamlit Cloud ([29cce11](https://github.com/benjaminawd-dev/StatementSensei/commit/29cce1188d631e198e23f5829f3dbcef246e726e))
+* replace pybadges with inline SVG badges ([1a399f0](https://github.com/benjaminawd-dev/StatementSensei/commit/1a399f0dd2e82512567a7e596aa1fe58a3cad795))
+* **tauri:** move to stable tauri 2 to resolve mismatched tauri-utils in lockfile ([a9b8777](https://github.com/benjaminawd-dev/StatementSensei/commit/a9b87772ae4eab5438012c9ffa45af4ef0149193))
+* **tauri:** pin tauri-runtime to 2.9.2 to match tauri-runtime-wry 2.9.3 ([cb185fc](https://github.com/benjaminawd-dev/StatementSensei/commit/cb185fcb17e8b253dea547cb5fc66f36f3f3b88f))
+* **tauri:** use core: prefix for Tauri 2 capability permissions ([e6d8b85](https://github.com/benjaminawd-dev/StatementSensei/commit/e6d8b8557dcb912033df61784fb4d8062cfadb3c))
+* **webapp:** drop custom theme so the light/dark switcher is available ([aed5d28](https://github.com/benjaminawd-dev/StatementSensei/commit/aed5d28def40df289bb73db7ebdbde23bc621ed0))
+* **webapp:** keep parse warnings across reruns and tidy Streamlit usage ([7c741a4](https://github.com/benjaminawd-dev/StatementSensei/commit/7c741a45be40f0ca3e31e150d299003910a1bf0f))
+
+
+### Code Refactoring
+
+* **webapp:** drop the Usage section from the About page ([d56155d](https://github.com/benjaminawd-dev/StatementSensei/commit/d56155d554dfdd3b608196e21acf2127540a6a2f))
+* **webapp:** link the monopoly badge directly to the repo ([e92a111](https://github.com/benjaminawd-dev/StatementSensei/commit/e92a11126e119a15bea1549a8d5691a9ba0b2681))
+* **webapp:** move the monopoly badge to the bottom of the About page ([77154c2](https://github.com/benjaminawd-dev/StatementSensei/commit/77154c2cffff7ce3c7c2fcda99a50f56b6211d65))
+* **webapp:** put the FAQ tab first on the About page ([4833fff](https://github.com/benjaminawd-dev/StatementSensei/commit/4833fffb8cb4afc2b8175564f79bc3057f8c93d8))
+* **webapp:** show the monopoly badge under the app version ([7887a02](https://github.com/benjaminawd-dev/StatementSensei/commit/7887a020f2d94fca44e5a763eb4e35a8cc1a4311))
+
+
+### Documentation
+
+* add DEV.md describing the dev fork ([d838034](https://github.com/benjaminawd-dev/StatementSensei/commit/d838034691e27a9ae01f418a25f6d5b11aa50b9f))
+* **webapp:** explain monopoly in the About FAQ ([c3ca9b2](https://github.com/benjaminawd-dev/StatementSensei/commit/c3ca9b20f4fdf269d8f5816dc543b8a70fd147bd))
+* **webapp:** trim the monopoly FAQ entry ([c38d3cf](https://github.com/benjaminawd-dev/StatementSensei/commit/c38d3cf07f37acdd473de4df0de9ed149cc78a97))
+
+
+### Build System
+
+* **deps:** bump cookie ([c7d74a4](https://github.com/benjaminawd-dev/StatementSensei/commit/c7d74a4624a8f4acb77ef6cf9897ad4fed77b85b))
+* **deps:** bump cookie from 0.18.2 to 0.18.3 in /tauri/src-tauri in the cargo group across 1 directory ([8dedd2a](https://github.com/benjaminawd-dev/StatementSensei/commit/8dedd2a479b5a44112fa11d9e60caf818c031972))
+* **deps:** bump cross-spawn ([7a618f2](https://github.com/benjaminawd-dev/StatementSensei/commit/7a618f285a444c58bf35dbdf228018ae5d831e1f))
+* **deps:** bump cross-spawn from 7.0.3 to 7.1.2 in /tauri in the npm_and_yarn group across 1 directory ([19ea302](https://github.com/benjaminawd-dev/StatementSensei/commit/19ea302c21f1119637ce918a025d4b4e94be7f7d))
+* **deps:** bump monopoly-core to 0.23.1 ([0cb0e85](https://github.com/benjaminawd-dev/StatementSensei/commit/0cb0e858a28ae59a4d99b4955424a13706e5c57c))
+* **deps:** bump rustls ([c3dd460](https://github.com/benjaminawd-dev/StatementSensei/commit/c3dd460e054ac0ac48b97a199ff3302adcc78be7))
+* **deps:** bump serde_with ([08f58c1](https://github.com/benjaminawd-dev/StatementSensei/commit/08f58c1f5e7d887647ccd4960c25cf01955e42cc))
+* **deps:** bump streamlit to 1.69.0 ([a210cb9](https://github.com/benjaminawd-dev/StatementSensei/commit/a210cb97871fba16c867ef70d4a81973e05452ee))
+* **deps:** bump streamlit to 1.69.0 ([d4b6205](https://github.com/benjaminawd-dev/StatementSensei/commit/d4b6205401416fffc17a1ea62f40ef4d04b45be2))
+* **deps:** bump the actions group across 1 directory with 11 updates ([12f2ac7](https://github.com/benjaminawd-dev/StatementSensei/commit/12f2ac70dbbc82085b843dfa2e6e36746f138b5f))
+* **deps:** bump the cargo group across 1 directory with 10 updates ([be2302e](https://github.com/benjaminawd-dev/StatementSensei/commit/be2302e4eda7dee2764708ab0a4086086d8fd7ea))
+* **deps:** bump the npm_and_yarn group across 1 directory with 7 updates ([de63c41](https://github.com/benjaminawd-dev/StatementSensei/commit/de63c41c5c3aba091bfaa45c4b120b4640e32118))
+* **deps:** pin monopoly-core 0.24.0 in requirements.txt ([39bfc8f](https://github.com/benjaminawd-dev/StatementSensei/commit/39bfc8f82158d31a3ef0270202bca72519892a47))
+* **deps:** update dependency monopoly-core to v0.23.4 ([524b814](https://github.com/benjaminawd-dev/StatementSensei/commit/524b814aad86e65e551ecde27905e7c2974060ba))
+* **deps:** update dependency monopoly-core to v0.23.5 ([85c11f6](https://github.com/benjaminawd-dev/StatementSensei/commit/85c11f635bc718a008ab6bc9009146e9876afbd2))
+* **deps:** update dependency monopoly-core to v0.23.6 ([6e49f0d](https://github.com/benjaminawd-dev/StatementSensei/commit/6e49f0dcf8b48cf55784bb0302f361ff982befe1))
+* **deps:** update dependency monopoly-core to v0.23.7 ([1eea3db](https://github.com/benjaminawd-dev/StatementSensei/commit/1eea3db949d2dd368d473776ea6e1ca38b4f193b))
+* **deps:** update dependency monopoly-core to v0.23.8 ([711836e](https://github.com/benjaminawd-dev/StatementSensei/commit/711836e6755b82f469b750916f6a689fbfd184d3))
+* **deps:** update dependency monopoly-core to v0.23.9 ([5761412](https://github.com/benjaminawd-dev/StatementSensei/commit/576141238cae76c6ea63d39bb9c83cffc073a235))
+* **deps:** update dependency monopoly-core to v0.24.0 ([bcae220](https://github.com/benjaminawd-dev/StatementSensei/commit/bcae220681f9fb3ecaef42c74bd2213a9978d7de))
+* **deps:** update dependency monopoly-core to v0.24.0 ([37368fb](https://github.com/benjaminawd-dev/StatementSensei/commit/37368fbd442bcce828e3ca334e136e8096026dd9))
+* **deps:** update dependency monopoly-core to v0.24.1 ([e9a1466](https://github.com/benjaminawd-dev/StatementSensei/commit/e9a14662705db79d47d2d82d3c4222fed839d45d))
+* **deps:** update desktop app dependencies with known vulnerabilities ([d43672a](https://github.com/benjaminawd-dev/StatementSensei/commit/d43672abc5b88dcc711ceb24d8039af5fb9a7a27))
+* install from uv.lock and auto-merge monopoly-core bumps ([be1cfaf](https://github.com/benjaminawd-dev/StatementSensei/commit/be1cfaf6fe4773d6560c145085d270134fa2b2d1))
+* install from uv.lock and auto-merge monopoly-core bumps ([de9c85f](https://github.com/benjaminawd-dev/StatementSensei/commit/de9c85fec593560f8f50769805a932ddfdd2c14f))
+* install git in the Docker builder for pybadges ([71e8703](https://github.com/benjaminawd-dev/StatementSensei/commit/71e8703f816fadbfe8484388f3717ff4209d38c4))
+* point uv at the venv with VIRTUAL_ENV ([aeaa4a5](https://github.com/benjaminawd-dev/StatementSensei/commit/aeaa4a5035f779e69c4a02e0688c156b7e83107d))
+* require Python 3.11 or newer ([d961b5f](https://github.com/benjaminawd-dev/StatementSensei/commit/d961b5f404c43ea2c20e887624178ce6d815796e))
+* slim the Docker image and drop the committed sdist from requirements ([f190618](https://github.com/benjaminawd-dev/StatementSensei/commit/f190618574f02b75a71decbe8a49404842ca94da))
+
 ## [0.10.16](https://github.com/benjamin-awd/StatementSensei/compare/v0.10.15...v0.10.16) (2026-12-23)
 
 
